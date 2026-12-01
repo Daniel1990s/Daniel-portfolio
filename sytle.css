@@ -864,3 +864,24 @@ body.light-theme .btn-outline {
     margin-right: 12px;
   }
 }
+.profile-photo {
+  width: 135px;
+  height: 135px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50%;
+  border: 6px solid #30334d;
+  margin: 0 auto 20px;
+  display: block;
+  box-shadow: 0 0 30px rgba(146, 116, 255, 0.25);
+}
+.project-status {
+  display: inline-block;
+  color: #67d9e8;
+  background: rgba(103, 217, 232, 0.1);
+  border: 1px solid rgba(103, 217, 232, 0.25);
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 11px;
+  margin-bottom: 12px;
+}
