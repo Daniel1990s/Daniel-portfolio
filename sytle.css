@@ -885,3 +885,37 @@ body.light-theme .btn-outline {
   font-size: 11px;
   margin-bottom: 12px;
 }
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.project-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 9px 16px;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.github-link {
+  color: white;
+  background: #242938;
+  border: 1px solid #41485c;
+}
+
+.demo-link {
+  color: white;
+  background: #9274ff;
+  border: 1px solid #9274ff;
+}
+
+.project-link:hover {
+  transform: translateY(-3px);
+  opacity: 0.85;
+}
