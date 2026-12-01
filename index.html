@@ -1,0 +1,293 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Daniel - Web Developer creating modern, responsive digital experiences.">
+  <meta name="theme-color" content="#090b14">
+  <title>Daniel | Web Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="sytle.css">
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <header class="header">
+    <nav class="navbar container">
+      <a href="#home" class="logo">Daniel<span>.</span></a>
+
+      <button class="menu-toggle" id="menu-toggle"
+        aria-label="Open navigation" aria-expanded="false"
+        aria-controls="nav-links">
+
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+       <button class="theme-toggle" id="theme-toggle"
+        aria-label="Switch to light theme">
+        ☀️
+        </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact" class="nav-contact">Contact Me</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero container" id="home">
+      <div class="hero-content reveal">
+        <div class="availability">
+          <span class="status-dot"></span>
+          Available for opportunities
+        </div>
+
+        <p class="eyebrow">HELLO, MY NAME IS</p>
+
+        <h1>Daniel<span>.</span></h1>
+
+        <h2>I'm a <span class="gradient-text" id="typing-text">Web Developer</span></h2>
+
+        <p class="hero-description">
+          I create modern, responsive, and user-friendly websites.
+          I love turning creative ideas into beautiful digital experiences.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">
+            Explore My Work ↗
+          </a>
+          <a href="#contact" class="btn btn-outline">
+            Contact Me
+          </a>
+        </div>
+
+        <div class="social-links">
+          <a href="https://github.com/Daniel1990s" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="visual-glow"></div>
+        <div class="profile-card">
+          <div class="profile-avatar">D<span>.</span></div>
+          <h3>Daniel</h3>
+          <p>Web Developer</p>
+          <div class="profile-line"></div>
+          <div class="profile-tags">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </div>
+        </div>
+        <div class="floating-badge badge-one">{"</>"}</div>
+        <div class="floating-badge badge-two">✦ Creative</div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section container" id="about">
+      <div class="section-heading reveal">
+        <p class="eyebrow">GET TO KNOW ME</p>
+        <h2>About <span class="gradient-text">Me</span></h2>
+      </div>
+
+      <div class="about-content reveal">
+        <div class="about-icon">D.</div>
+        <div>
+          <h3>Building digital experiences that matter.</h3>
+          <p>
+            I'm Daniel, a passionate web developer who enjoys creating
+            beautiful and functional websites. I focus on writing clean
+            code, building responsive layouts, and delivering smooth
+            user experiences.
+          </p>
+          <p>
+            I'm always learning new technologies, improving my skills,
+            and exploring creative ways to solve problems through code.
+          </p>
+          <a href="#contact" class="text-link">Let's work together ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">MY EXPERTISE</p>
+          <h2>Skills & <span class="gradient-text">Technologies</span></h2>
+          <p class="section-description">
+            Technologies I use to bring ideas to life.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <div class="skill-icon">🌐</div>
+            <h3>HTML5</h3>
+            <p>Semantic and accessible web structures.</p>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-icon">🎨</div>
+            <h3>CSS3</h3>
+            <p>Responsive layouts, styling and animations.</p>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-icon">⚡</div>
+            <h3>JavaScript</h3>
+            <p>Interactive and dynamic web experiences.</p>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-icon">📱</div>
+            <h3>Responsive Design</h3>
+            <p>Websites that work across screen sizes.</p>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-icon">🔧</div>
+            <h3>Git & GitHub</h3>
+            <p>Version control and project collaboration.</p>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-icon">💻</div>
+            <h3>VS Code</h3>
+            <p>My development environment and workflow.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section container" id="projects">
+      <div class="section-heading reveal">
+        <p class="eyebrow">MY RECENT WORK</p>
+        <h2>Featured <span class="gradient-text">Projects</span></h2>
+        <p class="section-description">
+          A selection of projects showcasing my creativity and skills.
+        </p>
+      </div>
+
+<div class="project-filters">
+  <button class="filter-btn active" data-filter="all">All</button>
+  <button class="filter-btn" data-filter="website">Websites</button>
+  <button class="filter-btn" data-filter="app">Applications</button>
+</div>
+
+
+      <div class="projects-grid">
+
+        <article class="project-card reveal">
+          <div class="project-preview preview-one">
+            <span>01</span>
+            <div class="preview-content">
+              <div class="preview-symbol">✦</div>
+              <h3>Creative Studio</h3>
+              <p>Design. Create. Inspire.</p>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Creative Agency Website</h3>
+            <p>A modern landing page for a creative digital agency.</p>
+            <div class="project-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+            <a href="#" class="text-link">View Project ↗</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-preview preview-two">
+            <span>02</span>
+            <div class="preview-content">
+              <div class="preview-symbol">◈</div>
+              <h3>ShopSmart</h3>
+              <p>Shopping made simple.</p>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>E-commerce Website</h3>
+            <p>A clean online shopping experience with interactive elements.</p>
+            <div class="project-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+            <a href="#" class="text-link">View Project ↗</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-preview preview-three">
+            <span>03</span>
+            <div class="preview-content">
+              <div class="preview-symbol">⌁</div>
+              <h3>TaskFlow</h3>
+              <p>Organize your day.</p>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Task Management App</h3>
+            <p>A simple productivity interface for organizing daily tasks.</p>
+            <div class="project-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+            <a href="#" class="text-link">View Project ↗</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-alt" id="contact">
+      <div class="container contact-container reveal">
+        <p class="eyebrow">LET'S CONNECT</p>
+        <h2>Have a project in <span class="gradient-text">mind?</span></h2>
+        <p>
+          I'm always interested in meeting new people and exploring
+          exciting opportunities. Let's create something amazing together.
+        </p>
+
+        <a href="mailto:your-email@example.com" class="btn btn-primary">
+          Get In Touch ↗
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <a href="#home" class="logo">Daniel<span>.</span></a>
+      <p>© <span id="year"></span> Daniel. Built with passion and code.</p>
+      <a href="#home" class="back-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+<button id="back-to-top" aria-label="Back to top">
+  ↑
+</button>
+
+</body>
+</html>
